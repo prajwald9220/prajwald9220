@@ -16,7 +16,7 @@
 
 B.E. Computer Engineering (CSE) student at **Savitribai Phule Pune University (SPPU)**, expected graduation **2027**, with a strong interest in **AI-assisted full-stack web development**.
 
-I build responsive websites and web applications using **HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB**, and use AI tools for prompt-based code generation, customization, and debugging. I'm keen to learn 3D and interactive web experiences.
+I build responsive websites and web applications using **HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB** and use AI tools for prompt-based code generation, customization and debugging. I'm keen to learn 3D and interactive web experiences.
 
 - 📍 **Location:** Pune, Maharashtra, India
 - 🎓 **Degree:** B.E. (CSE), SPPU | Expected 2027 | CGPA: 6.2
@@ -31,13 +31,13 @@ I build responsive websites and web applications using **HTML, CSS, JavaScript, 
 
 Production website for a Nagpur-based construction business. Visitors request free estimates through a validated enquiry form saved to MongoDB and emailed to the owner.
 
-- Used AI tools and prompt-based workflows for development, and handled design, content, database integration, email notifications, and Netlify/GitHub deployment.
+- Used AI tools and prompt-based workflows for development, and handled design, content, database integration, email notifications and Netlify/GitHub deployment.
 - **Tech:** HTML, CSS, JavaScript, Node.js (Netlify Functions), MongoDB Atlas, Nodemailer (Gmail)
 
 ### 🗺️ Pune Explore: Tourism & Destination Web App
 [![GitHub](https://img.shields.io/badge/GitHub-Pune--Explore-181717?style=flat-square&logo=github)](https://github.com/prajwald9220/Pune-Explore) [![Live](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://pune-explore-prajwal.netlify.app)
 
-An interactive, responsive full-stack web application that guides travelers through Pune's Historical Places, Hill Stations, and Spiritual Pune.
+An interactive, responsive full-stack web application that guides travelers through Pune's Forts, Historical Places, Hill Stations and Spiritual Pune.
 
 - **Tech:** HTML5, CSS3 (Grid/Flexbox, hover animations), JavaScript (ES6+), Node.js, Express.js, MongoDB, Netlify
 
@@ -49,7 +49,7 @@ An interactive, responsive full-stack web application that guides travelers thro
 
 **Database:** MongoDB, Mongoose
 
-**AI-Assisted Development:** ChatGPT, Google Gemini, Claude, AI website builders, prompt-based workflows
+**AI-Assisted Development:** ChatGPT, Google Gemini, Claude, Deepseek, AI website builders, prompt-based workflows
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,git,github,netlify,vscode,python" />
@@ -79,6 +79,7 @@ AI Technology · AI-Assisted Web Development · Full-Stack Development · 3D Web
 ## 🤝 Soft Skills & Languages
 
 **Soft Skills:** Problem Solving, Teamwork, Leadership, Team Coordination, Creative Thinking, Communication
+
 **Languages:** English, Hindi, Marathi
 
 ---
