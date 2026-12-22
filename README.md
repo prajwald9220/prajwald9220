@@ -2,11 +2,11 @@
 
 # Hey 👋 I'm Prajwal Deshmukh
 
-### AI-Driven Full-Stack Builder | B.E. Computer Engineering Student
+### AI-Driven Full-Stack Builder | B.E. Computer Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prajwal%20Deshmukh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-deshmukh-917302289)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prajwaldeshmukh567go@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Live%20Website-Deshmukh%20Civil-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.deshmukhcivilconstruction.com)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prajwaldeshmukh567go@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-deshmukh-917302289)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajwald9220)
 
 </div>
 
