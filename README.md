@@ -12,6 +12,11 @@
 
 ---
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prajwald9220&theme=react-dark&hide_border=true" alt="Contribution graph" />
+</p>
+
+
 ## 👨‍💻 About Me
 
 B.E. Computer Engineering (CSE) student at **Savitribai Phule Pune University (SPPU)**, expected graduation **2027**, with a strong interest in **AI-assisted full-stack web development**.
