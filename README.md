@@ -19,7 +19,7 @@ B.E. Computer Engineering (CSE) student at **Savitribai Phule Pune University (S
 I build responsive websites and web applications using **HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB** and use AI tools for prompt-based code generation, customization and debugging. I'm keen to learn 3D and interactive web experiences.
 
 - 📍 **Location:** Pune, Maharashtra, India
-- 🎓 **Degree:** B.E. (CSE), SPPU | Expected 2027 | CGPA: 6.2
+- 🎓 **Degree:** B.E. (CSE), SPPU | Expected 2027
 - 💼 **Open to:** Full-Stack and AI-Assisted Web Development internships
 
 ---
